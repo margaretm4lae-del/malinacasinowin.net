@@ -1,0 +1,19 @@
+{
+    "name": "Malina Casino: Gioca e Vinci Online in Italia | Casino Malina",
+    "short_name": "PowerPlay",
+    "start_url": ".",
+    "display": "standalone",
+    "description": "Malina Casino ti offre un\u2019esperienza di gioco unica e sicura | Malina Online Casino legale in Italia con bonus e tornei esclusivi",
+    "icons": [
+        {
+            "src": "images/fav.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/fav.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
